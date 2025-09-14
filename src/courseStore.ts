@@ -16,7 +16,7 @@ interface CourseState {
   addCourse: (course: Course) => void;
   dropCourse: (id: string) => void;
 }
-export const useCourseStore = create<CourseState>((set, get) => ({
+export const useCourseStore = create<CourseState>((set) => ({
   courses: [
     { id: "1", code: "10301211", nameTH: "คณิตศาสตร์สำหรับวิทยาการคอมพิวเตอร์", nameEN: "Mathematics for Computer Science", credit: 3, teacher: "อ.พยุงศักษ์", grade: "A", dropped: false },
     { id: "2", code: "10301222 ", nameTH: "โครงสร้างข้อมูลและอัลกอริทึม", nameEN: "Data Structure and Algorithm", credit: 3, teacher: "อ.ปวีณ", grade: "B+", dropped: false },
